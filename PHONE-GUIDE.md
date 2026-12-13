@@ -30,6 +30,10 @@ Tip: once it's open, use "Add to Home screen" in Chrome or Safari so it opens li
 - Looks are saved in this phone's browser, up to 48.
 - Garment photos work with Lucy 2.6 only. Eden Live uses the words.
 
+## Clothes only
+
+"Clothes only" (under AI mix, on by default) shows the AI only over the clothes. The room, face, hair and hands stay the real camera picture. It needs the page opened from the website, because the clothes finder (in the `mp` folder) loads from there; opened as a saved file, the whole AI picture shows. Untick it for full costumes like Spider-Man.
+
 ## Cost
 
 - The top bar shows today's spend against your cap (default Rs 2,000 a day). At the cap the AI pauses. Change it in Settings.
