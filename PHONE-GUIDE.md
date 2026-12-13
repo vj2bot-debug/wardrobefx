@@ -39,6 +39,8 @@ Tip: once it's open, use "Add to Home screen" in Chrome or Safari so it opens li
 
 ## Settings
 
+- **Saved keys:** every fal key you save is listed under the key box with a name you can change. Tap **Use** to switch, **Remove** to delete it from this phone. The keys stay only in this phone's browser and go only to fal. A key must be the key id, a colon, then the secret; a half key or a Decart key is refused.
+
 - **Picture shape:** landscape (1280x720) or portrait (720x1280) for Lucy.
 - **Hide the AI's first frames:** how long the plain camera shows before the AI fades in. Raise it if the start still looks glitchy.
 - **Mix** slider: blends the AI with the real camera.
