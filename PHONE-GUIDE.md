@@ -26,7 +26,7 @@ Tip: once it's open, use "Add to Home screen" in Chrome or Safari so it opens li
 - **More > Add garment photos:** pick several photos at once. Each becomes a look named after its file, so `red_silk_saree.jpg` becomes "Red silk saree".
 - **New look** and **Edit selected look:** rename it, change the photo, or use **Design the outfit** (garment, colour, material, detail, and "clothes only" to keep the face and background) to write the prompt for you.
 - Every look shows a drawn picture of its outfit so you can choose by eye. A look with a garment photo shows the photo instead. The drawn pictures are not sent to the AI.
-- **More > Add Indian and superhero looks** adds the 16 ready-made Indian, Superman-style and Spider-Man-style looks if they are missing.
+- **More > Add ready-made looks** adds the 34 ready-made looks if they are missing: Indian wear, Superman-style and Spider-Man-style suits, Christmas (Santa, Mrs Claus, elf, jumper), Doomsday characters (Doctor Doom, Thor, Loki, Captain America, Fantastic Four and Magneto styles) and Indian kings and queens (Baahubali, Bhallaladeva, Devasena, Sivagami, Rajput, Maratha, Mughal and Chola).
 - Looks are saved in this phone's browser, up to 48.
 - Garment photos work with Lucy 2.6 only. Eden Live uses the words.
 
